@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "name": "PET Jar 500ml",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "10g",
+    "price": 28.00,
+    "image": "images/image55.png",
+    "description": "Standard 500ml PET jar for food and beverage packaging."
+  },
+  {
+    "id": 2,
+    "name": "PET Jar 1L",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "55g",
+    "price": 14.00,
+    "image": "images/image77.png",
+    "description": "1L PET jar, ideal for dry food and condiments."
+  },
+  {
+    "id": 3,
+    "name": "PET Jar 2L",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "32g",
+    "price": 9.00,
+    "image": "images/image88.png",
+    "description": "2L PET jar with wide mouth opening."
+  },
+  {
+    "id": 4,
+    "name": "PET Jar 250ml",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/image99.png",
+    "description": "Compact 250ml PET jar for spices and sauces."
+  },
+  {
+    "id": 5,
+    "name": "Plastic Jar Type 1",
+    "category": "Plastic",
+    "material": "PP",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/PLASTIC JARS11.png",
+    "description": "Durable plastic jar suitable for cosmetics and food."
+  },
+  {
+    "id": 6,
+    "name": "Plastic Jar Type 2",
+    "category": "Plastic",
+    "material": "PP",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/PLASTIC JARS 22.png",
+    "description": "Wide-mouth plastic jar for creams and pastes."
+  },
+  {
+    "id": 7,
+    "name": "Plastic Jar Type 3",
+    "category": "Plastic",
+    "material": "PP",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/plastic jars 22 (3).png",
+    "description": "Lightweight plastic jar with snap-lock lid."
+  },
+  {
+    "id": 8,
+    "name": "Plastic Jar Type 4",
+    "category": "Plastic",
+    "material": "PP",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/plastic jars 22 (4).png",
+    "description": "Heavy-duty plastic jar for industrial use."
+  },
+  {
+    "id": 9,
+    "name": "Glass Jar Type 1",
+    "category": "Glass",
+    "material": "Glass",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/glass (1).png",
+    "description": "Classic glass jar for premium food packaging."
+  },
+  {
+    "id": 10,
+    "name": "Glass Jar Type 2",
+    "category": "Glass",
+    "material": "Glass",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/glass (2).png",
+    "description": "Airtight glass jar for preserves and pickles."
+  },
+  {
+    "id": 11,
+    "name": "Glass Jar Type 3",
+    "category": "Glass",
+    "material": "Glass",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/glass (3).png",
+    "description": "Decorative glass jar for honey and jams."
+  },
+  {
+    "id": 12,
+    "name": "Glass Jar Type 4",
+    "category": "Glass",
+    "material": "Glass",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/glass (4).png",
+    "description": "Wide-mouth glass jar for kitchen storage."
+  },
+  {
+    "id": 13,
+    "name": "Pharmaceutical Jar Type 1",
+    "category": "Pharmaceutical",
+    "material": "HDPE",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/Pharmaceutical Jars1.png",
+    "description": "Child-resistant pharmaceutical jar for tablets and capsules."
+  },
+  {
+    "id": 14,
+    "name": "Pharmaceutical Jar Type 2",
+    "category": "Pharmaceutical",
+    "material": "HDPE",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/Pharmaceutical Jars2.png",
+    "description": "Tamper-evident pharmaceutical jar for medications."
+  },
+  {
+    "id": 15,
+    "name": "Pharmaceutical Jar Type 3",
+    "category": "Pharmaceutical",
+    "material": "HDPE",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/Pharmaceutical Jars3.png",
+    "description": "Moisture-proof pharmaceutical jar for supplements."
+  },
+  {
+    "id": 16,
+    "name": "Pharmaceutical Jar Type 4",
+    "category": "Pharmaceutical",
+    "material": "HDPE",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/Pharmaceutical Jars4.png",
+    "description": "UV-resistant pharmaceutical jar for light-sensitive products."
+  }
+]

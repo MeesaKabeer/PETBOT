@@ -1,0 +1,213 @@
+/* GOLLBAL STYLING START */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+
+li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+/* GOlLBAL STYLING ENG */
+
+
+/* nav-start */
+header{
+    width: 100%;
+    background-color: rgb(0, 20, 49);
+}
+
+ .nav-link{
+    color: #fff;
+    margin: 0 10px;
+ }
+ .nav-link.active{
+    color: #fff !important;
+    background-color: rgb(6, 182, 0);
+ }
+ .nav-link:hover{
+    color: #fff !important;
+    background-color: rgb(6, 182, 0);
+ }
+ .nav-link.dropdown-toggle:focus{
+    color: #fff !important;
+ }
+ .Downloard-btn{
+    background: green;
+    padding: 8px 15px;
+    border-radius: 5px;
+    display: inline-block;
+    text-align: center;
+ }
+ .Downloard-btn:hover{
+    background: darkgreen;
+ }
+/* nav-end */
+
+/* home page styling start */
+
+/* main-start */
+main{
+    min-height: 90vh;
+    background-image: url('./images/image3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+main{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5,)), url('./images/image3.png');
+    background-size: cover;
+}
+/* main-END */
+
+:root { 
+    --primary-color: green;
+}
+.bg-primary{
+    background-color: #002d72 !important;
+}
+.btn.btn-primary{
+    background-color: var(--primary-color);
+    border: var(--primary-color);
+}
+
+.btn.btn-primary:hover{
+    background-color: darkgreen;
+    border: darkgreen;
+}
+
+.btn.btn-outline-primary{
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.btn.btn-outline-primary:hover{
+    color: #007200;
+    background-color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+/* main-end */
+.was-validated input:invalid,
+.was-validated textarea:invalid {
+    border: 2px solid red;
+}
+
+.was-validated input:valid,
+.was-validated textarea:valid {
+    border: 2px solid green;
+}
+/* card start */
+.shadow:hover {
+    transform: translateY(-8px);
+    transition: 0.3s;
+}
+/* card end */
+
+ /* icons section start -- */
+ .icon-circle {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.5rem;
+ }
+
+ .text-primary-dark {
+    color: #002d72;
+    font-size: 0.85rem;
+ }
+
+ .text-muted {
+    font-size: 0.75rem;
+ }
+
+ @media (min-width: 992px) {
+    .border-end-custom {
+        border-right: 1px solid #dee2e6;
+    }
+ }
+
+ .bi{
+    line-height: 0;
+ }
+/*  icons section end -- */
+/* card start */
+.card {
+    margin-top: 0rem;
+}
+.card img{
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+}
+.row{
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+.card-img-top{
+    height: 220px;
+    width: 100%;
+    object-fit: contain;
+}
+.details-img{
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+}
+
+.details-box{
+    padding-top: 60px;
+}
+  .jar-card { transition: transform 0.3s; }
+        .jar-card:hover { transform: translateY(-5px); }
+        .jar-img { max-height: 180px; object-fit: contain; }
+        .modal-img { max-height: 300px; object-fit: contain; 
+}
+.bottle-card { transition: transform 0.3s; }
+        .bottle-card:hover { transform: translateY(-5px); }
+        .bottle-img { max-height: 180px; object-fit: contain; }
+        .modal-img { max-height: 300px; object-fit: contain; }
+/* card end */
+
+/* gallery start */
+.gallery {
+  column-count: 3;
+  column-gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+@media (max-width: 992px) {
+  .gallery {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 576px) {
+  .gallery {
+    column-count: 1;
+  }
+}
+/* gallery end */
+/* home page styling end */
+
+/* footer-start */
+.footer-bg{
+    background-color: #001B5B
+}
+/* footer-end */

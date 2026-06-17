@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "name": "PET Bottle 5L",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "10g",
+    "price": 28.00,
+    "image": "images/IMAGE11.png",
+    "description": "Heavy-duty 5L PET bottle, ideal for water and beverages."
+  },
+  {
+    "id": 2,
+    "name": "PET Bottle 2L",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "55g",
+    "price": 14.00,
+    "image": "images/IMAGE22.png",
+    "description": "Lightweight 2L PET bottle for soft drinks and juices."
+  },
+  {
+    "id": 3,
+    "name": "PET Bottle 1L",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "32g",
+    "price": 9.00,
+    "image": "images/IMAGE33.png",
+    "description": "Compact 1L PET bottle, perfect for on-the-go use."
+  },
+  {
+    "id": 4,
+    "name": "PET Bottle 500ml",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/IMAGE44.png",
+    "description": "Standard 500ml PET bottle for mineral water."
+  },
+  {
+    "id": 5,
+    "name": "PET Bottle BBB Series",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "10g",
+    "price": 28.00,
+    "image": "images/BBB.png",
+    "description": "BBB series PET bottle with ergonomic grip design."
+  },
+  {
+    "id": 6,
+    "name": "PET Bottle ABCD Series",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "55g",
+    "price": 14.00,
+    "image": "images/ABCD.png",
+    "description": "ABCD series PET bottle for industrial packaging."
+  },
+  {
+    "id": 7,
+    "name": "PET Bottle 123 Series",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "32g",
+    "price": 9.00,
+    "image": "images/123.png",
+    "description": "123 series PET bottle with wide base stability."
+  },
+  {
+    "id": 8,
+    "name": "PET Bottle XYZ Series",
+    "category": "PET",
+    "material": "PET",
+    "neckSize": "28mm",
+    "weight": "20g",
+    "price": 6.50,
+    "image": "images/XYZ.png",
+    "description": "XYZ series PET bottle, slim profile design."
+  },
+  {
+    "id": 9,
+    "name": "PP Bottle Type 1",
+    "category": "PP",
+    "material": "PP",
+    "neckSize": "28mm",
+    "weight": "10g",
+    "price": 28.00,
+    "image": "images/PP1 BOTTLE.png",
+    "description": "Type 1 PP bottle, chemical-resistant and durable."
+  },
+  {
+    "id": 10,
+    "name": "PP Bottle Type 2",
+    "category": "PP",
+    "material": "PP",
+    "neckSize": "28mm",
+    "weight": "10g",
+    "price": 28.00,
+    "image": "images/pp2 bottle.png",
+    "description": "Type 2 PP bottle with heat-resistant properties."
+  },
+  {
+    "id": 11,
+    "name": "PP Bottle Type 3",
+    "category": "PP",
+    "material": "PP",
+    "neckSize": "28mm",
+    "weight": "10g",
+    "price": 28.00,
+    "image": "images/pp3 bottle.png",
+    "description": "Type 3 PP bottle for pharmaceutical use."
+  },
+  {
+    "id": 12,
+    "name": "PP Bottle Type 4",
+    "category": "PP",
+    "material": "PP",
+    "neckSize": "28mm",
+    "weight": "10g",
+    "price": 28.00,
+    "image": "images/pp4 bottle.png",
+    "description": "Type 4 PP bottle, food-grade certified."
+  },
+  {
+    "id": 13,
+    "name": "PC Bottle Type 1",
+    "category": "PC",
+    "material": "PC",
+    "neckSize": "28mm",
+    "weight": "55g",
+    "price": 14.00,
+    "image": "images/PC1 BOTTLES.png",
+    "description": "Type 1 PC bottle, crystal-clear polycarbonate."
+  },
+  {
+    "id": 14,
+    "name": "PC Bottle Type 2",
+    "category": "PC",
+    "material": "PC",
+    "neckSize": "28mm",
+    "weight": "55g",
+    "price": 14.00,
+    "image": "images/pc2 bottle.png",
+    "description": "Type 2 PC bottle with impact-resistant design."
+  },
+  {
+    "id": 15,
+    "name": "PC Bottle Type 3",
+    "category": "PC",
+    "material": "PC",
+    "neckSize": "28mm",
+    "weight": "55g",
+    "price": 14.00,
+    "image": "images/pc3 bottle.png",
+    "description": "Type 3 PC bottle for reusable applications."
+  },
+  {
+    "id": 16,
+    "name": "PC Bottle Type 4",
+    "category": "PC",
+    "material": "PC",
+    "neckSize": "28mm",
+    "weight": "55g",
+    "price": 14.00,
+    "image": "images/pc4 bottle.png",
+    "description": "Type 4 PC bottle, heavy-duty industrial grade."
+  }
+]
